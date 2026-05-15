@@ -1,0 +1,6 @@
+@TollPlaza_HostAddress = http://localhost:5121
+
+GET {{TollPlaza_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
