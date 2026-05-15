@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# SQLite dev database (TollSystem.Api)
+tollsystem.db
+tollsystem.db-shm
+tollsystem.db-wal
