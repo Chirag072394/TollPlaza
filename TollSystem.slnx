@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Modules/">
+    <Project Path="TollSystem.VehicleDetection/TollSystem.VehicleDetection.csproj" Id="6cdad84b-2a3e-412c-9973-73d4610a5a99" />
+    <Project Path="TollSystem.TollManagement/TollSystem.TollManagement.csproj" Id="061ce8b5-3ccc-4803-995e-165ff6f59ad3" />
+    <Project Path="TollSystem.Pricing/TollSystem.Pricing.csproj" Id="75f00617-4b0d-4984-ac2d-e16f6557075d" />
+  </Folder>
+  <Project Path="Shared/TollSystem.Shared.csproj" Id="d9efadc7-d6c7-430b-a34a-fab22fe37b01" />
+  <Project Path="TollSystem.Api/TollSystem.Api.csproj" />
+  <Project Path="TollSystem.Infrastructure/TollSystem.Infrastructure.csproj" Id="b67109a9-3c33-44ab-900c-7d4e692d7a6f" />
+</Solution>
